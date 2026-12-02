@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ContaBanco · demonstração · thaynabdstec</title>
+<meta name="description" content="Simulação de contas bancárias: abra contas, deposite, saque e veja o extrato. Versão web do projeto ContaBanco, em Java.">
+<link rel="icon" href="icone.webp">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<header class="topo"><nav class="nav" aria-label="Menu"><a class="marca" href="https://thaynabdstec.com/"><img src="icone.webp" alt="" width="36" height="36">thaynabdstec</a><a href="https://thaynabdstec.com/#projetos">Projetos</a></nav></header>
+<main id="conteudo" class="demo">
+  <section class="heroi"><div>
+    <p class="papel"><span aria-hidden="true">🏦</span> ContaBanco — simulação de conta bancária</p>
+    <p class="chamada">Java 21 · regras de negócio · testes automatizados (versão web desta demonstração)</p>
+    <p class="intro">Abra contas, faça depósitos e saques, consulte o saldo e veja o extrato. As regras são as mesmas do projeto original: saldo inicial não negativo, saque até o saldo disponível, valores com no máximo duas casas decimais. Os dados ficam salvos neste navegador.</p>
+  </div></section>
+
+  <section aria-labelledby="t-abrir">
+    <h2 id="t-abrir"><span aria-hidden="true">🆕</span> Abrir conta</h2>
+    <form id="form-abrir" class="demo-form" novalidate>
+      <label>Agência <input name="agencia" maxlength="10" placeholder="0001"></label>
+      <label>Número da conta <input name="numero" inputmode="numeric" maxlength="9" placeholder="1001"></label>
+      <label>Nome do cliente <input name="nome" maxlength="80" placeholder="Maria Silva"></label>
+      <label>Saldo inicial (R$) <input name="saldo" inputmode="decimal" placeholder="0,00"></label>
+      <button class="botao" type="submit">Abrir conta</button>
+    </form>
+    <p id="msg-abrir" class="demo-msg" role="status"></p>
+  </section>
+
+  <section aria-labelledby="t-contas">
+    <h2 id="t-contas"><span aria-hidden="true">👥</span> Contas</h2>
+    <div id="contas" class="grade"></div>
+    <p id="vazio" class="intro">Nenhuma conta aberta ainda. Abra a primeira acima.</p>
+  </section>
+
+  <section id="operar" aria-labelledby="t-operar" hidden>
+    <h2 id="t-operar"><span aria-hidden="true">💳</span> Movimentar: <span id="titulo-conta"></span></h2>
+    <div class="demo-form">
+      <label>Valor (R$) <input id="valor" inputmode="decimal" placeholder="100,00"></label>
+      <div class="acoes">
+        <button class="botao" type="button" data-op="depositar">Depositar</button>
+        <button class="botao secundario" type="button" data-op="sacar">Sacar</button>
+        <button class="botao secundario" type="button" data-op="saldo">Consultar saldo</button>
+      </div>
+    </div>
+    <p id="msg-operacao" class="demo-msg" role="status"></p>
+    <h3>Extrato</h3>
+    <ul id="extrato" class="contatos"></ul>
+  </section>
+
+  <section aria-labelledby="t-reset">
+    <button id="zerar" class="botao secundario" type="button">Apagar dados desta demonstração</button>
+  </section>
+</main>
+<footer class="rodape"><p>© 2026 Thayná Batista da Silva · <a href="https://thaynabdstec.com/">Voltar ao portfólio</a></p></footer>
+<script src="app.js" defer></script>
+</body>
+</html>

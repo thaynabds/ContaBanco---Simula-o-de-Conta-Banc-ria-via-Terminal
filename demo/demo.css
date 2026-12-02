@@ -1,0 +1,12 @@
+.demo .demo-form { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); align-items: end; background: var(--card); border: 1px solid var(--borda); border-radius: 16px; padding: 1.2rem; }
+.demo label { display: grid; gap: .3rem; font-weight: 600; }
+.demo input { font: inherit; padding: .6rem .7rem; border: 1px solid var(--borda); border-radius: 10px; background: var(--fundo); color: var(--texto); }
+.demo input:focus-visible { outline: 3px solid var(--roxo); outline-offset: 2px; }
+.demo .demo-form .acoes { grid-column: 1 / -1; }
+.demo-msg { min-height: 1.5rem; font-weight: 600; }
+.demo-msg.erro { color: #b3261e; }
+.demo-msg.ok { color: #0d7a3a; }
+.conta { background: var(--card); border: 1px solid var(--borda); border-radius: 14px; padding: 1rem; cursor: pointer; }
+.conta[aria-pressed="true"] { border-color: var(--roxo); box-shadow: 0 0 0 2px var(--roxo) inset; }
+.conta strong { display: block; }
+.saldo-grande { font-size: 1.6rem; font-weight: 700; color: var(--roxo); }
