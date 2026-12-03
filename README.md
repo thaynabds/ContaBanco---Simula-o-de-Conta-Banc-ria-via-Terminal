@@ -2,6 +2,8 @@
 
 # ContaBanco
 
+<!-- testes -->[![Testes](https://img.shields.io/badge/testes-11%20automatizados-2e7d32)](.github/workflows/testes.yml)<!-- /testes -->
+
 [![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://docs.oracle.com/en/java/javase/17/)
 [![JUnit](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)](https://junit.org/junit5/docs/current/user-guide/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
